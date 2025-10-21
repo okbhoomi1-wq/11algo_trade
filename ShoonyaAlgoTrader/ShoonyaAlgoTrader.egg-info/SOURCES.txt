@@ -1,0 +1,7 @@
+README.md
+setup.py
+ShoonyaAlgoTrader.egg-info/PKG-INFO
+ShoonyaAlgoTrader.egg-info/SOURCES.txt
+ShoonyaAlgoTrader.egg-info/dependency_links.txt
+ShoonyaAlgoTrader.egg-info/requires.txt
+ShoonyaAlgoTrader.egg-info/top_level.txt

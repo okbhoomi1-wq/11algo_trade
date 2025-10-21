@@ -4,15 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="de06d6ec-cb60-487a-b954-65ad22ed4f03" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/algo_trade.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/setup.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/api_helper.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    <list default="true" id="de06d6ec-cb60-487a-b954-65ad22ed4f03" name="Changes" comment="21-10-25 15:42">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -129,12 +122,25 @@
       <updated>1761024633410</updated>
       <workItem from="1761024634439" duration="8296000" />
       <workItem from="1761034715625" duration="902000" />
-      <workItem from="1761040756320" duration="605000" />
+      <workItem from="1761040756320" duration="1323000" />
     </task>
+    <task id="LOCAL-00001" summary="21-10-25 15:42">
+      <option name="closed" value="true" />
+      <created>1761041578263</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1761041578263</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="21-10-25 15:42" />
+    <option name="LAST_COMMIT_MESSAGE" value="21-10-25 15:42" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

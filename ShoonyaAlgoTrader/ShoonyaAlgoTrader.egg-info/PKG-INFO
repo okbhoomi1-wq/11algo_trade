@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: ShoonyaAlgoTrader
+Version: 0.1
+Requires-Dist: pyotp
+Requires-Dist: requests
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: matplotlib
+Requires-Dist: pytz
+Requires-Dist: pyyaml
+Requires-Dist: ShoonyaApi-py
+Dynamic: requires-dist

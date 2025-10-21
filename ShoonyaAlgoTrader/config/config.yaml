@@ -1,0 +1,6 @@
+mode: live
+symbols: ['NIFTY', 'BANKNIFTY']
+interval: '1m'
+capital: 200000
+risk_per_trade: 0.01
+data_source: 'Shoonya'

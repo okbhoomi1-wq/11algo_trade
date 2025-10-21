@@ -1,0 +1,12 @@
+pandas
+numpy
+requests
+websocket-client
+PyYAML
+loguru
+ta
+backtrader
+python-dotenv
+NorenRestApiPy
+schedule
+openpyxl
