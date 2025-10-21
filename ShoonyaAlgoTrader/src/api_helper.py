@@ -1,8 +1,7 @@
-from NorenRestApiPy.NorenApi import  NorenApi
-from threading import Timer
-import pandas as pd
-import time
 import concurrent.futures
+import time
+
+from NorenRestApiPy.NorenApi import NorenApi
 
 api = None
 class Order:

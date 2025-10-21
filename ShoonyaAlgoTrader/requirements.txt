@@ -1,12 +1,9 @@
+pyotp
+requests
 pandas
 numpy
-requests
-websocket-client
-PyYAML
-loguru
-ta
-backtrader
-python-dotenv
-NorenRestApiPy
-schedule
-openpyxl
+matplotlib
+pytz
+pyyaml
+# Shoonya API (install wheel separately)
+# NorenRestApiPy==0.0.30

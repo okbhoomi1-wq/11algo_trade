@@ -8,5 +8,4 @@ Requires-Dist: numpy
 Requires-Dist: matplotlib
 Requires-Dist: pytz
 Requires-Dist: pyyaml
-Requires-Dist: ShoonyaApi-py
 Dynamic: requires-dist

@@ -1,5 +1,7 @@
-import logging, os
+import logging
+import os
 from logging.handlers import RotatingFileHandler
+
 
 def get_logger(name, file='logs/execution.log'):
     os.makedirs(os.path.dirname(file), exist_ok=True)
