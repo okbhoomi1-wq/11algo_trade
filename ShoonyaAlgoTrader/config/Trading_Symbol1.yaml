@@ -1,0 +1,7 @@
+exchange: NFO
+symbol: BANKNIFTY
+expiry: 28OCT2025
+instrument: OPTIDX
+option_type: CE
+strike_step: 100
+no_of_strikes_atm: 5

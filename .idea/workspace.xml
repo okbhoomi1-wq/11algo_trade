@@ -4,23 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="de06d6ec-cb60-487a-b954-65ad22ed4f03" name="Changes" comment="21-10-25 15:42">
-      <changelist_data name="santo" email="okbhoomi1@gmail.com" automatic="false" />
-      <change afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/api/1shoonya_api_connector.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/algo_trade.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/algo_trade.iml" afterDir="false" />
+    <list default="true" id="de06d6ec-cb60-487a-b954-65ad22ed4f03" name="Changes" comment="22-10-25 00:53">
+      <change afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/config/Trading_Symbol1.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/data/raw/live_feed1.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/ShoonyaAlgoTrader.egg-info/PKG-INFO" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/ShoonyaAlgoTrader.egg-info/PKG-INFO" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/ShoonyaAlgoTrader.egg-info/SOURCES.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/ShoonyaAlgoTrader.egg-info/SOURCES.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/ShoonyaAlgoTrader.egg-info/requires.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/ShoonyaAlgoTrader.egg-info/requires.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/ShoonyaAlgoTrader.egg-info/top_level.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/ShoonyaAlgoTrader.egg-info/top_level.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/config/credentials.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/config/credentials.yaml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/requirements.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/setup.py" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/setup.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/api/shoonya_api_connector.py" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/api/shoonya_api_connector.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/api_helper.py" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/api_helper.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/utils/helpers.py" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/utils/helpers.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/utils/logger.py" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/utils/logger.py" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/startup.py" beforeDir="false" afterPath="$PROJECT_DIR$/ShoonyaAlgoTrader/src/startup.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -41,6 +30,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="santo &lt;okbhoomi1@gmail.com&gt;" />
+      </list>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
@@ -79,6 +73,7 @@
     &quot;Python.api_helper.executor&quot;: &quot;Run&quot;,
     &quot;Python.bt-run.executor&quot;: &quot;Run&quot;,
     &quot;Python.helpers.executor&quot;: &quot;Run&quot;,
+    &quot;Python.live_feed1.executor&quot;: &quot;Run&quot;,
     &quot;Python.main.executor&quot;: &quot;Run&quot;,
     &quot;Python.setup.executor&quot;: &quot;Run&quot;,
     &quot;Python.setup_structure.executor&quot;: &quot;Run&quot;,
@@ -91,7 +86,7 @@
     &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;master&quot;,
     &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;E:/algo_trade/ShoonyaAlgoTrader/src/api&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/algo_trade/ShoonyaAlgoTrader/config&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
@@ -104,9 +99,9 @@
 }</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\algo_trade\ShoonyaAlgoTrader\config" />
       <recent name="E:\algo_trade\ShoonyaAlgoTrader\src\api" />
       <recent name="E:\algo_trade\ShoonyaAlgoTrader\src\utils" />
-      <recent name="E:\algo_trade\ShoonyaAlgoTrader\config" />
       <recent name="E:\algo_trade\ShoonyaAlgoTrader\src" />
     </key>
   </component>
@@ -160,7 +155,9 @@
       <workItem from="1761040756320" duration="7614000" />
       <workItem from="1761051493448" duration="10757000" />
       <workItem from="1761063595283" duration="8955000" />
-      <workItem from="1761072727369" duration="1878000" />
+      <workItem from="1761072727369" duration="6774000" />
+      <workItem from="1761105365356" duration="1030000" />
+      <workItem from="1761106471471" duration="2843000" />
     </task>
     <task id="LOCAL-00001" summary="21-10-25 15:42">
       <option name="closed" value="true" />
@@ -178,7 +175,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761042239819</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="22-10-25 00:53">
+      <option name="closed" value="true" />
+      <created>1761074672466</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1761074672466</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -186,10 +191,12 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="21-10-25 15:42" />
-    <option name="LAST_COMMIT_MESSAGE" value="21-10-25 15:42" />
+    <MESSAGE value="22-10-25 00:53" />
+    <option name="LAST_COMMIT_MESSAGE" value="22-10-25 00:53" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/algo_trade$setup.coverage" NAME="setup Coverage Results" MODIFIED="1761072839149" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ShoonyaAlgoTrader" />
+    <SUITE FILE_PATH="coverage/algo_trade$live_feed1.coverage" NAME="live_feed1 Coverage Results" MODIFIED="1761106361332" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ShoonyaAlgoTrader/src/data/raw" />
+    <SUITE FILE_PATH="coverage/algo_trade$setup.coverage" NAME="setup Coverage Results" MODIFIED="1761106547657" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ShoonyaAlgoTrader" />
     <SUITE FILE_PATH="coverage/algo_trade$activate_this.coverage" NAME="activate_this Coverage Results" MODIFIED="1761042777776" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/.venv/Scripts" />
     <SUITE FILE_PATH="coverage/algo_trade$startup.coverage" NAME="startup Coverage Results" MODIFIED="1761033728698" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ShoonyaAlgoTrader/src" />
     <SUITE FILE_PATH="coverage/algo_trade$bt_run.coverage" NAME="bt-run Coverage Results" MODIFIED="1761043140703" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/.venv/Scripts" />
@@ -198,6 +205,6 @@
     <SUITE FILE_PATH="coverage/algo_trade$main.coverage" NAME="main Coverage Results" MODIFIED="1761071436069" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
     <SUITE FILE_PATH="coverage/algo_trade$api_helper.coverage" NAME="api_helper Coverage Results" MODIFIED="1761048953904" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ShoonyaAlgoTrader/src/api/ShoonyaApi-py-master" />
     <SUITE FILE_PATH="coverage/algo_trade$test_api.coverage" NAME="test_api Coverage Results" MODIFIED="1761048980473" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ShoonyaAlgoTrader/src/api/ShoonyaApi-py-master" />
-    <SUITE FILE_PATH="coverage/algo_trade$shoonya_api_connector.coverage" NAME="shoonya_api_connector Coverage Results" MODIFIED="1761074413475" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ShoonyaAlgoTrader/src/api" />
+    <SUITE FILE_PATH="coverage/algo_trade$shoonya_api_connector.coverage" NAME="shoonya_api_connector Coverage Results" MODIFIED="1761107909698" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/ShoonyaAlgoTrader/src/api" />
   </component>
 </project>
